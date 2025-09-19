@@ -38,3 +38,14 @@ export interface FlightMargin {
   updatedAt: string;
   updatedBy: string;
 }
+
+export interface PackageMargin {
+  id: string;
+  region: string;
+  destination?: string;
+  marginPercentage: number;
+  fixedMargin?: number;
+  seasonalMultiplier?: number;
+  updatedAt: string;
+  updatedBy: string;
+}

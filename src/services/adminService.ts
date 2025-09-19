@@ -48,6 +48,7 @@ let mockFlightMargins: FlightMargin[] = [
   }
 ];
 
+
 // Photo Management
 export const photoService = {
   async getPhotos(category?: string, destinationId?: string): Promise<Photo[]> {
@@ -174,6 +175,7 @@ export const flightMarginService = {
     mockFlightMargins = mockFlightMargins.filter(margin => margin.id !== marginId);
   }
 };
+
 
 // Hotel Management
 export const hotelService = {

@@ -35,6 +35,7 @@ import HotelMarginManagement from './pages/admin/HotelMarginManagement';
 import FlightManagement from './pages/admin/FlightManagement';
 import UserManagement from './pages/admin/UserManagement';
 import FlightMarginManagement from './pages/admin/FlightMarginManagement';
+import PackageMarginManagement from './pages/admin/PackageMarginManagement';
 
 // Initialize React Query client
 const queryClient = new QueryClient();
@@ -92,6 +93,14 @@ function App() {
                   element={
                     <ProtectedRoute requiredPermission="manage_flight_margins">
                       <FlightMarginManagement />
+                    </ProtectedRoute>
+                  }
+                />
+                <Route
+                  path="package-margins"
+                  element={
+                    <ProtectedRoute requiredPermission="manage_flight_margins">
+                      <PackageMarginManagement />
                     </ProtectedRoute>
                   }
                 />

@@ -29,7 +29,8 @@ import {
   AccountCircle,
   Notifications,
   Hotel,
-  TrendingUp
+  TrendingUp,
+  LocalOffer
 } from '@mui/icons-material';
 import { useAdmin } from '../../contexts/AdminContext';
 import { useNavigate, useLocation, Outlet } from 'react-router-dom';
@@ -52,6 +53,7 @@ const AdminLayout: React.FC = () => {
     { text: 'Flight Management', icon: <FlightTakeoff />, path: '/admin/flights' },
     { text: 'User Management', icon: <People />, path: '/admin/users' },
     { text: 'Flight Margins', icon: <FlightTakeoff />, path: '/admin/flight-margins' },
+    { text: 'Package Margins', icon: <LocalOffer />, path: '/admin/package-margins' },
     { text: 'Settings', icon: <Settings />, path: '/admin/settings' },
   ];
 
